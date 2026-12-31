@@ -1,0 +1,8 @@
+name: "muse_promote_telegram"
+title: "Muse 免费领取机器人操作教程"
+description: "在云端浏览器扫码登录 Telegram 网页版，操作第三方机器人 @MusePromoteBot 每日签到攒机会、提交 Muse 邀请码助力并截图报告（电报签到、Muse Promote、免费领取、邀请码助力）。"
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
